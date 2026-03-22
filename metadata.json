@@ -1,0 +1,7 @@
+{
+  "name": "Voz em Livro",
+  "description": "Transforme sua fala em um livro estruturado de 1000 páginas, com correções automáticas, destaques impactantes e formatação precisa de 1100 caracteres por página.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
